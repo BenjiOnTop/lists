@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>Tracker — Sign in</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="auth-body">
+  <main class="auth-card">
+    <h1 class="auth-title">Product Tracker</h1>
+    <p class="auth-sub">Sign in to continue</p>
+
+    <form id="login-form" class="form" novalidate>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" id="email" autocomplete="email" required />
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <input type="password" id="password" autocomplete="current-password" required minlength="6" />
+      </label>
+
+      <button type="submit" class="btn btn-primary" id="login-btn">Sign in</button>
+      <button type="button" class="btn btn-ghost" id="signup-btn">Create account</button>
+
+      <p id="auth-msg" class="auth-msg" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script type="module" src="./js/auth.js"></script>
+</body>
+</html>
